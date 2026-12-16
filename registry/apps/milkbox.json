@@ -8,7 +8,7 @@
   "source": "https://github.com/kypflug/milkbox",
   "build": {
     "repo": "kypflug/milkbox",
-    "ref": "d87a3407d892ddb4567c796cd4aa69af1807b9a8",
+    "ref": "55b5b34fbc110bc09ee2c6bcdabef0b339632ab0",
     "install": "npm ci",
     "command": "npm run build",
     "output": "dist"
